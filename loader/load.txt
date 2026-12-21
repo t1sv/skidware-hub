@@ -1,11 +1,5 @@
-local s=game:GetService("UserInputService")
-local t=s.TouchEnabled and not s.KeyboardEnabled
-if t then
- loadstring(game:HttpGet("https://raw.githubusercontent.com/t1sv/skidware-hub/refs/heads/main/loader/mload",true))()
-else
- loadstring(game:HttpGet("https://raw.githubusercontent.com/t1sv/skidware-hub/refs/heads/main/loader/swh.lua",true))()
-end
+loadstring(game:HttpGet("https://raw.githubusercontent.com/t1sv/skidware-hub/refs/heads/main/loader/swh.lua", true))()
 
---// This loads the specified loader for each device
---// Feel free to spread this script around
---// Having problems? Join our server!
+-- you can just run that script or run this load txt
+--// Feel free to share the script
+--// Having problems? Join our server.
