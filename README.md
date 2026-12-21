@@ -11,7 +11,7 @@
 - Each script is different, and while some bring parts similar to "Super Parts V4," they vary in formation, size, and functionality—making them all unique and cool!
 
 🔒 Is This Safe?
-- Yes, it's completely safe. The only reason the code is obfuscated is to prevent it from being stolen. It's actually really easy to create anyway. If you don't trust the script and need further proof, add me, and I’ll show you the code. I have no reason to add anything malicious—I gain nothing from doing so.
+- Yes, it's completely safe. Always make sure to use an alt though, if you want to avoid being banned.
 
 📌 How Do I Use It?
 - Copy the script from the hub.
@@ -24,5 +24,5 @@
 - It works on any game, but performs best in games where parts need to be unanchored,
 - Working Games: ✅ Natural Disasters ✅ Brookhaven ✅ Work at a Pizza place ✅ Sword Fighting Tycoon ✅... and many more!
 
-🎉 That’s Really It!
-- I was bored and decided to make this. The script is keyless, so enjoy!
+-- Enjoy the script, and share.
+<3
